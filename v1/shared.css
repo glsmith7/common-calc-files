@@ -42,3 +42,19 @@ footer {margin-top:20px}
 a {color:#075e59}
 [hidden] {display:none!important}
 @media (max-width:680px) {.layout {grid-template-columns:1fr} main {padding-top:25px}}
+
+.calculator-shell {max-width:1112px;margin:auto}
+.calculator-shell > main {width:100%;min-width:0}
+.calculator-menu {margin:16px 20px 0;padding:14px;font-size:.9rem}
+.calculator-menu h2 {font-size:1rem;margin:0 0 6px}
+.calculator-menu ul {list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0}
+.calculator-menu a {display:block;padding:6px 8px;border-radius:5px}
+.calculator-menu a:hover {background:#e5f4f2}
+.calculator-menu a[aria-current=page] {background:#e5f4f2;font-weight:700}
+.last-updated {font-size:.82rem}
+@media (min-width:1024px) {
+  .calculator-shell {display:grid;grid-template-columns:minmax(0,1fr) 212px}
+  .calculator-shell > main {grid-column:1;grid-row:1}
+  .calculator-menu {grid-column:2;grid-row:1;align-self:start;margin:40px 20px 0 0}
+  .calculator-menu ul {display:block}
+}
