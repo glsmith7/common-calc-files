@@ -6,7 +6,8 @@
     ["bmi", "Body mass index"],
     ["eds", "hEDS criteria"],
     ["framingham", "Framingham risk"],
-    ["preg-calc", "Pregnancy dating"]
+    ["preg-calc", "Pregnancy dating"],
+    ["pots", "Serial blood pressure and heart rate tabulation."]
   ];
   const list = document.querySelector(".calculator-menu ul");
   if (list) {
