@@ -6,6 +6,7 @@
     ["bmi", "Body mass index"],
     ["eds", "hEDS criteria"],
     ["framingham", "Framingham risk"],
+    ["kfre", "Kidney failure risk"],
     ["preg-calc", "Pregnancy dating"],
     ["pots", "Serial blood pressure and heart rate tabulation."]
   ];
