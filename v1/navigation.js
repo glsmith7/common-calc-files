@@ -7,6 +7,7 @@
     ["bmi", "Body mass index"],
     ["eds", "hEDS criteria"],
     ["framingham", "Framingham risk"],
+    ["HbA1c-interpretation", "HbA1c interpretation"],
     ["kfre", "Kidney failure risk"],
     ["preg-calc", "Pregnancy dating"],
     ["pots", "Serial blood pressure and heart rate tabulation."]
