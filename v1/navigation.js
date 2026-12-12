@@ -3,6 +3,7 @@
 // Add new calculators here. The menu is sorted by its visible labels.
 {
   const calculators = [
+    ["adult-adhd-screen", "Adult ADHD screening"],
     ["bmi", "Body mass index"],
     ["eds", "hEDS criteria"],
     ["framingham", "Framingham risk"],
