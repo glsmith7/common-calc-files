@@ -9,6 +9,7 @@
     ["framingham", "Framingham risk"],
     ["HbA1c-interpretation", "HbA1c interpretation"],
     ["kfre", "Kidney failure risk"],
+    ["peds-pain-meds", "Pediatric pain medication doses"],
     ["preg-calc", "Pregnancy dating"],
     ["pots", "Serial blood pressure and heart rate tabulation."]
   ];
