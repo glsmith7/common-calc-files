@@ -11,7 +11,8 @@
     ["kfre", "Kidney failure risk"],
     ["peds-pain-meds", "Pediatric pain and fever medication doses"],
     ["preg-calc", "Pregnancy dating"],
-    ["pots", "Serial blood pressure and heart rate tabulation."]
+    ["pots", "Serial blood pressure and heart rate tabulation."],
+    ["strep-score", "Strep throat screening"]
   ];
   const list = document.querySelector(".calculator-menu ul");
   if (list) {
